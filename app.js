@@ -22,7 +22,9 @@ app.use(morgan("dev"));
 app.use(express.json({ limit: "10mb" }));
 app.use(express.urlencoded({ extended: true, limit: "10mb" }));
 
-const API_BASE = '/'
+// const API_BASE = '/'
+const API_BASE = "/api/";
+
 // Routes - adjust paths as needed
 const authRoutes = require("./routes/authRoutes");
 const formRoutes = require("./routes/formroutes");
